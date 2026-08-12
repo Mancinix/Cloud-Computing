@@ -88,9 +88,7 @@ Throughout this project, I strengthened my ability to:
 - Build foundational understanding of Azure architecture  
 - Use Azure to support data management, analytics, and automation  
 - Apply legal and ethical frameworks (GDPR and DPA 2018)  
-- Understand Microsoft Fabric’s workflow from ingestion → analytics → visualisation  
-
-✅ This reinforces my capability as a **Trainer – Data Analyst**, enabling me to guide learners through cloud fundamentals with real-world examples.
+- Understand Microsoft Fabric’s workflow from ingestion → analytics → visualisation
 
 ---
 
@@ -126,23 +124,4 @@ The project included designing an Azure-based solution for a pet shop:
 ### ✔️ Data Modelling & Storage  
 - Customer, product, and transaction datasets  
 - Formats: CSV, JSON, Parquet  
-- Encryption, access control, backup & recovery planning  
-
----
-
-## 📸 Screenshots  
-_Add screenshots of your Azure portal, labs, Fabric exercises, and SQL tasks here._
-
----
-
-## ✨ About the Author  
-
-**Yusuf Satilmis**  
-Trainer – Data Analyst  
-
-Helping learners build job-ready skills in:
-- Cloud Computing (Azure)  
-- Data Analytics (Power BI, SQL)  
-- Excel & Tableau  
-
----
+- Encryption, access control, backup & recovery planning
