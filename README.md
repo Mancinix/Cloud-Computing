@@ -5,11 +5,15 @@
 
 ## 🛠 Core Technologies (Visual Overview)
 
-<p align="left">
+<p align="center">
   <img src="https://images.seeklogo.com/logo-png/43/3/azure-sql-database-logo-png_seeklogo-434046.png" alt="Azure SQL Database" width="90"/>
+  &nbsp;&nbsp;&nbsp;
   <img src="https://cdn.freelogovectors.net/wp-content/uploads/2022/03/azure_cosmos_db_logo_freelogovectors.net_.png" alt="Azure Cosmos DB" width="90"/>
+  &nbsp;&nbsp;&nbsp;
   <img src="https://img.icons8.com/color/1200/azure-storage-connection.jpg" alt="Azure Storage Account" width="90"/>
+  &nbsp;&nbsp;&nbsp;
   <img src="https://intellifysolutions.com/wp-content/uploads/2024/08/Microsoft-Fabric-Logo-1.png" alt="Microsoft Fabric" height="50", width="100"/>
+  &nbsp;&nbsp;&nbsp;
 </p>
 
 ---
